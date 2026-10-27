@@ -33,16 +33,19 @@ in with lib; {
         user.email = cfg.email;
         ui.default-command = "lg";
         aliases.lg = ["log" "--no-pager" "--limit" "10"];
-        aliases.pr = ["util" "exec" "--" "sh" "-c" "hub" "pull-request" "--browse" "-h" "closest_bookmark(@)"];
+        aliases.pr = ["util" "exec" "--" "sh" "-c" "hub pull-request --browse -h closest_bookmark(@)"];
         colors.prefix.underline = true;
         merge-tools.difft = {
           diff-args = ["--color=always" "$left" "$right"];
         };
         git.push-new-bookmarks = true;
-#        template-aliases = {
-#          "format_short_change_id(id)" = "id.shortest";
-#        };
-        revsets.bookmark-advance-to = "closest_pushable(@)";
+        templates.git_push_bookmark = ''
+          separate(
+              "-",
+               description.match(regex:"^[[:upper:]]+-[[:digit:]]+"),
+               change_id.short())
+        '';
+        revsets.bookmark-advance-to = "@-";
         signing = {
           sign-all = true;
           backend = "gpg";
