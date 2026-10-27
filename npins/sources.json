@@ -158,10 +158,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.6.1",
-      "revision": "6e9ccda9e623e5bb775fcaae24aa6f4741a3962b",
-      "url": "https://api.github.com/repos/karinushka/paneru/tarball/refs/tags/v0.6.1",
-      "hash": "sha256-jZracsK04tcES2p6k727NZTp1rnp3Pv+2p5cFPwZxBA="
+      "version": "v0.5.2",
+      "revision": "b1b6abbd3f1a4be138152b6f0389c9ff1b27a269",
+      "url": "https://api.github.com/repos/karinushka/paneru/tarball/refs/tags/v0.5.2",
+      "hash": "sha256-OCMg6Yk0ysF+JHOaPIY9SP9azox4KVmS7R4pkuwD+K0="
     },
     "podman": {
       "type": "Url",
