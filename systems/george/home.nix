@@ -137,7 +137,7 @@ in {
       name = secrets.user.name;
       email = secrets.user.email;
       github-user = "eddsteel";
-      key = "8433C6F9F807CE8E8DFA99EFB10455BC05772724";
+      key = "72575BB74113B7BC5086533E09D6528E95C14C00";
       jj = true;
     };
 
