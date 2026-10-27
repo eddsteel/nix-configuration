@@ -178,6 +178,8 @@ in {
       }
     ];
   };
+  home.file.".config/swiftbar/plugins/pd.sh".source =
+    let pd = secrets.xbar.widget.pd; in "${builtins.fetchGit pd.git}/${pd.src}";
 
   home.file.".wvlet/profiles.yml".source = (pkgs.formats.yaml {}).generate "wvlet-config" {
     profiles = secrets.wvlet.config;
@@ -197,7 +199,7 @@ in {
         <password>${o.password}</password>
       </server>
     '';
-    in ''
+  in ''
       <?xml version='1.0' encoding='utf-8'?>
       <settings>
         <servers>
