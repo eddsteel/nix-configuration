@@ -4,7 +4,7 @@
       "type": "Url",
       "url": "https://d20adtppz83p9s.cloudfront.net/OSX_ARM64/latest/AWS_VPN_Client_ARM64.pkg",
       "unpack": false,
-      "hash": "sha256-ReCK6+ZphUr9eFHkYpi3uqLeyHk5J0ImVrqOFJzYWCY="
+      "hash": "sha256-aiBZhtxhW87RX1qGi2u5GvtEBHrCEfHucqi3i1kQyvE="
     },
     "brainzo": {
       "type": "Git",
@@ -33,9 +33,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "b2f8c5cabf046fccc55bda9375643684c7fd2acd",
-      "url": "https://github.com/nix-darwin/nix-darwin/archive/b2f8c5cabf046fccc55bda9375643684c7fd2acd.tar.gz",
-      "hash": "sha256-rGPhon9BPrx8/suy0Vz6/xH28AOPvWfbcBPYJYP6FNA="
+      "revision": "6aeca6d08f214472307be8f701f398307e2d0567",
+      "url": "https://github.com/nix-darwin/nix-darwin/archive/6aeca6d08f214472307be8f701f398307e2d0567.tar.gz",
+      "hash": "sha256-XcOK2DSuA0mAGNEpVyW9cffzc0SqEN7YtWn+FU0zV3A="
     },
     "exfalso": {
       "type": "Url",
@@ -47,8 +47,8 @@
       "type": "MutableUrl",
       "update_url": "https://download.mozilla.org/?product=firefox-latest-ssl&os=osx&lang=en-CA",
       "unpack": false,
-      "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/158.0.1/mac/en-CA/Firefox%20158.0.1.dmg",
-      "hash": "sha256-r94wNp7eEtt9psxCWm3b2O5LSAQEbMlqa/K1ScH3MnQ="
+      "url": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/162.0/mac/en-CA/Firefox%20162.0.dmg",
+      "hash": "sha256-1cVqKSf03rkf772KeOijwKtXBukVzEY12VB8pWmqxYY="
     },
     "git-web-link": {
       "type": "Git",
@@ -87,9 +87,9 @@
       },
       "branch": "master",
       "submodules": false,
-      "revision": "ab97a5d09e0f2aa7339cfd35ec5824fd6653e27c",
-      "url": "https://github.com/nix-community/home-manager/archive/ab97a5d09e0f2aa7339cfd35ec5824fd6653e27c.tar.gz",
-      "hash": "sha256-J73EBU30r2hXvHCcBtaigQDAIu/GGPYk1nc6P9THcmg="
+      "revision": "24e60be4c1e46ad242ef55631be1eabcb5f4065e",
+      "url": "https://github.com/nix-community/home-manager/archive/24e60be4c1e46ad242ef55631be1eabcb5f4065e.tar.gz",
+      "hash": "sha256-QaGnMLLsQ5OAAZmbvCPVN3gzJbgQKctlXnc/ObujPvY="
     },
     "idea": {
       "type": "MutableUrl",
@@ -127,9 +127,9 @@
       },
       "branch": "nixos-unstable",
       "submodules": false,
-      "revision": "02c087f3fe673c9e317f206a627cb6b910336dbe",
-      "url": "https://github.com/NixOS/nixpkgs/archive/02c087f3fe673c9e317f206a627cb6b910336dbe.tar.gz",
-      "hash": "sha256-IoNisKcGbUjdd45qCqywGMCYmZ5EnkxezvLII0FWwNA="
+      "revision": "f13cc2263db2091fb4650f8029eb334455cbde33",
+      "url": "https://github.com/NixOS/nixpkgs/archive/f13cc2263db2091fb4650f8029eb334455cbde33.tar.gz",
+      "hash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA="
     },
     "omp": {
       "type": "GitRelease",
@@ -142,10 +142,10 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v18.12.5",
-      "revision": "7a63c0e813ab0aceb34c22022ed97e81ed882f59",
-      "url": "https://api.github.com/repos/yuxqiu/omp-nix/tarball/refs/tags/v18.12.5",
-      "hash": "sha256-DXaT+BU7egDGeFW7QZLEm+IIgj3cogtnWLH9YLTjHJo="
+      "version": "v19.4.11",
+      "revision": "d9f7b81a4aa534ee49ff4fa28babff46fe456acf",
+      "url": "https://api.github.com/repos/yuxqiu/omp-nix/tarball/refs/tags/v19.4.11",
+      "hash": "sha256-d7RqDJw3fncg+W+EVIsb/iofKDGqjK1q1ZWl3iROf58="
     },
     "paneru": {
       "type": "GitRelease",
@@ -158,16 +158,16 @@
       "version_upper_bound": null,
       "release_prefix": null,
       "submodules": false,
-      "version": "v0.5.2",
-      "revision": "b1b6abbd3f1a4be138152b6f0389c9ff1b27a269",
-      "url": "https://api.github.com/repos/karinushka/paneru/tarball/refs/tags/v0.5.2",
-      "hash": "sha256-OCMg6Yk0ysF+JHOaPIY9SP9azox4KVmS7R4pkuwD+K0="
+      "version": "v0.6.1",
+      "revision": "6e9ccda9e623e5bb775fcaae24aa6f4741a3962b",
+      "url": "https://api.github.com/repos/karinushka/paneru/tarball/refs/tags/v0.6.1",
+      "hash": "sha256-jZracsK04tcES2p6k727NZTp1rnp3Pv+2p5cFPwZxBA="
     },
     "podman": {
       "type": "Url",
-      "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.30.5/podman-desktop-1.30.5-universal.dmg",
+      "url": "https://github.com/podman-desktop/podman-desktop/releases/download/v1.31.0/podman-desktop-1.31.0-universal.dmg",
       "unpack": false,
-      "hash": "sha256-1IKMFAg9OgLdwRYFhB8qL6uolB2Heo3AtcC2Lg48IWQ="
+      "hash": "sha256-uxVO1C4G9bbkNAdt/d1jtnP3HqHN6LD0kYrPoBa/UaM="
     },
     "privx-cmd": {
       "type": "Url",
@@ -189,16 +189,16 @@
     },
     "terraform-docs": {
       "type": "Url",
-      "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.24.0/terraform-docs-v0.24.0-darwin-arm64.tar.gz",
+      "url": "https://github.com/terraform-docs/terraform-docs/releases/download/v0.25.1/terraform-docs-v0.25.1-darwin-arm64.tar.gz",
       "unpack": false,
-      "hash": "sha256-9rEU9LAy8/kgKrbCO/0ow8jmiu64qPEvwRi/IHMIHXE="
+      "hash": "sha256-stLGphjzMcrLL3ZhAqjpF/7HWLypVz4+U5p5muS84iU="
     },
     "wavebox-darwin": {
       "type": "MutableUrl",
       "update_url": "https://download.wavebox.app/latest/stable/macuniversal",
       "unpack": false,
-      "url": "https://download.wavebox.app/stable/macuniversal/Install%20Wavebox%20156.3.20.2.dmg",
-      "hash": "sha256-xEDQazTz2XppRek0ICKZhloKIC9RQ80LkrBEQV0e7F4="
+      "url": "https://download.wavebox.app/stable/macuniversal/Install%20Wavebox%20159.3.49.2.dmg",
+      "hash": "sha256-rlFTlJbeF2C3AEfT578wAeX7fTUxul0hHWheE0oDmeA="
     },
     "wavebox-linux": {
       "type": "MutableUrl",
