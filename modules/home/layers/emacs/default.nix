@@ -153,7 +153,6 @@ in {
         toml-mode
         csv
         ledger-mode
-        less-css-mode
         markdown-mode
         nix-mode
         groovy-mode

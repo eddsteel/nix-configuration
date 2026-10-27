@@ -206,7 +206,6 @@
 (use-package csv)
 (use-package groovy-mode)
 (use-package python-mode)
-(use-package less-css-mode)
 (use-package yaml-mode)
 (use-package idris-mode
   :config
